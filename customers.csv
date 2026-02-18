@@ -1,0 +1,22 @@
+customer_id,age,region,acquisition_channel
+CUST001,34,North America,Social Media
+CUST002,28,Europe,Email Campaign
+CUST003,45,North America,Organic Search
+CUST004,31,Asia Pacific,Paid Ads
+CUST005,52,Europe,Referral
+CUST006,29,North America,Social Media
+CUST007,38,Europe,Organic Search
+CUST008,41,Asia Pacific,Email Campaign
+CUST009,26,North America,Paid Ads
+CUST010,55,Europe,Referral
+CUST011,33,Asia Pacific,Social Media
+CUST012,47,North America,Organic Search
+CUST013,36,Europe,Email Campaign
+CUST014,42,North America,Paid Ads
+CUST015,30,Asia Pacific,Social Media
+CUST016,49,Europe,Referral
+CUST017,27,North America,Organic Search
+CUST018,39,Asia Pacific,Email Campaign
+CUST019,44,Europe,Paid Ads
+CUST020,32,North America,Social Media
+CUST021,50,Asia Pacific,Referral
